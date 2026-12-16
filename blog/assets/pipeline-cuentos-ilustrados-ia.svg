@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">Un cuento ilustrado es un plan de trabajos: guion, biblia y una petición por página</title>
-  <desc id="desc">El guion sale en una petición a Claude Sonnet y la biblia visual en otra a Claude Haiku. Después, un abanico de peticiones de ilustración en paralelo a gpt-image, cada una con las tres anclas. Cada página que falla pasa por hasta 6 reintentos en cola, una reparación del prompt y, si sigue fallando, queda como fallida: su hueco muestra un marcador con botón de reintentar, gratis, y el resto del cuento se lee igual. Si un reintento o la reparación salen bien, la página queda lista. El cuento termina listo o listo con incidencias; error solo si la moderación aborta antes de ilustrar.</desc>
+  <desc id="desc">El guion sale en una petición a Claude Sonnet y la biblia visual en otra a Claude Haiku. Después, un abanico de peticiones de ilustración en paralelo a gpt-image, cada una con las tres anclas. Cada página que falla se recupera según la causa: un fallo técnico (caída, 429 o sin conexión) se reintenta hasta 6 veces con la misma petición; un rechazo de la moderación de OpenAI va directo a una reescritura del prompt con Sonnet. Si sigue fallando, la página queda fallida: su hueco muestra un marcador con botón de reintentar, gratis, y el resto del cuento se lee igual.</desc>
   <defs>
     <radialGradient id="bg-grad" cx="50%" cy="50%" r="75%">
       <stop offset="0%" stop-color="#0e1d35"/>
@@ -110,45 +110,47 @@
     <!-- Colector de páginas -->
     <path d="M555 223 H580 M555 291 H580 M555 359 H580 M555 427 H580 M555 517 H580 M580 223 V517" fill="none" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="2"/>
     <path d="M580 230 H612" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
-    <path d="M580 317 H612" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arr-blue)"/>
-    <text x="596" y="306" fill="#60a5fa" font-size="11" font-weight="600" text-anchor="middle">falla</text>
+    <path d="M580 340 H612" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+    <text x="597" y="330" fill="#60a5fa" font-size="10.5" font-weight="600" text-anchor="middle">t&#233;cnico</text>
+    <path d="M580 278 H817 V286" fill="none" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arr-cyan)"/>
+    <text x="700" y="272" fill="#22d3ee" font-size="10.5" font-weight="600" text-anchor="middle">rechazo de contenido</text>
     <text x="596" y="219" fill="#4ade80" font-size="11" font-weight="600" text-anchor="middle">sale</text>
 
-    <!-- Columna 3: escalera por página -->
+    <!-- Columna 3: recuperación por página, según la causa del fallo -->
     <text x="750" y="184" fill="#cbd5e1" font-size="11" font-weight="700" letter-spacing="0.8" text-anchor="middle">POR P&#193;GINA</text>
     <rect x="620" y="205" width="260" height="50" rx="10" fill="url(#green-grad)" stroke="#4ade80" stroke-opacity="0.6" stroke-width="1.5"/>
     <text x="638" y="235" fill="#ffffff" font-size="15" font-weight="700">Ilustraci&#243;n lista</text>
 
-    <text x="740" y="282" fill="#94a3b8" font-size="11" text-anchor="middle">falla: error, tiempo agotado o rechazo</text>
+    <!-- Rama técnica -->
+    <rect x="620" y="294" width="126" height="92" rx="10" fill="url(#blue-grad)" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="631" y="310" fill="#93c5fd" font-size="9" font-weight="800" letter-spacing="0.6">FALLO T&#201;CNICO</text>
+    <text x="631" y="329" fill="#ffffff" font-size="13" font-weight="700">Reintentar &#215;6</text>
+    <text x="631" y="345" fill="#93c5fd" font-size="10.5">misma petici&#243;n,</text>
+    <text x="631" y="358" fill="#93c5fd" font-size="10.5">espera creciente</text>
+    <text x="631" y="376" fill="#4ade80" font-size="10.5" font-weight="600">si sale: lista</text>
 
-    <rect x="620" y="292" width="260" height="50" rx="10" fill="url(#blue-grad)" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="638" y="313" fill="#ffffff" font-size="15" font-weight="700">1 &#183; Reintentar igual</text>
-    <text x="638" y="331" fill="#93c5fd" font-size="11.5">la misma petici&#243;n, con espera creciente</text>
-    <text x="864" y="318" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="end">&#215;6</text>
+    <!-- Rama de rechazo -->
+    <rect x="754" y="294" width="126" height="92" rx="10" fill="url(#blue-grad)" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="765" y="310" fill="#22d3ee" font-size="9" font-weight="800" letter-spacing="0.6">RECHAZO</text>
+    <text x="765" y="329" fill="#ffffff" font-size="13" font-weight="700">Reescribir &#215;1</text>
+    <text x="765" y="345" fill="#22d3ee" font-size="10.5">Sonnet cambia</text>
+    <text x="765" y="358" fill="#22d3ee" font-size="10.5">la escena</text>
+    <text x="765" y="376" fill="#4ade80" font-size="10.5" font-weight="600">si sale: lista</text>
 
-    <path d="M750 342 V372" fill="none" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arr-cyan)"/>
-    <text x="760" y="356" fill="#e2e8f0" font-size="11" font-weight="600">si fallan los 6,</text>
-    <text x="760" y="370" fill="#94a3b8" font-size="11">se cambia la petici&#243;n</text>
+    <text x="750" y="410" fill="#94a3b8" font-size="10.5" text-anchor="middle">t&#233;cnico: ca&#237;da, 429 o sin conexi&#243;n</text>
+    <text x="750" y="424" fill="#94a3b8" font-size="10.5" text-anchor="middle">rechazo: la moderaci&#243;n de OpenAI lo bloquea</text>
 
-    <rect x="620" y="380" width="260" height="60" rx="10" fill="url(#blue-grad)" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="638" y="400" fill="#ffffff" font-size="15" font-weight="700">2 &#183; Reescribir el prompt</text>
-    <text x="638" y="418" fill="#67e8f9" font-size="11.5">Sonnet lo corrige seg&#250;n el error</text>
-    <text x="638" y="432" fill="#67e8f9" font-size="11.5">y se prueba una vez m&#225;s</text>
-    <text x="864" y="406" fill="#22d3ee" font-size="14" font-weight="800" text-anchor="end">&#215;1</text>
-
-    <path d="M750 440 V462" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
-    <text x="760" y="456" fill="#94a3b8" font-size="11">sigue fallando</text>
+    <path d="M683 386 V398 M683 432 V460" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M683 452 V462" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr-gray)"/>
+    <path d="M817 386 V398 M817 432 V460" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <path d="M817 452 V462" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arr-gray)"/>
+    <text x="750" y="452" fill="#94a3b8" font-size="10.5" text-anchor="middle">sigue fallando</text>
 
     <rect x="620" y="468" width="260" height="76" rx="10" fill="#0b1323" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
-    <text x="638" y="489" fill="#e2e8f0" font-size="15" font-weight="700">3 &#183; P&#225;gina fallida</text>
+    <text x="638" y="489" fill="#e2e8f0" font-size="15" font-weight="700">P&#225;gina fallida</text>
     <text x="638" y="508" fill="#94a3b8" font-size="11.5">su hueco muestra un marcador con</text>
     <text x="638" y="523" fill="#94a3b8" font-size="11.5">bot&#243;n de reintentar, gratis; el resto</text>
     <text x="638" y="538" fill="#94a3b8" font-size="11.5">del cuento se lee igual</text>
-
-    <!-- Si un reintento o la reparación salen bien, la página vuelve a "Ilustración lista" -->
-    <path d="M880 317 H898 M880 405 H898 M898 405 V268 H866" fill="none" stroke="#4ade80" stroke-opacity="0.7" stroke-width="2"/>
-    <path d="M866 268 V260" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
-    <text x="904" y="296" fill="#4ade80" font-size="11" font-weight="600">sale</text>
 
     <!-- Salidas hacia el estado del cuento -->
     <path d="M880 220 H940" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>

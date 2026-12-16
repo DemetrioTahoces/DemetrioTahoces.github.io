@@ -6,7 +6,7 @@ Lo que me llevo:
 
 🧩 El guion sale de una vez, con Claude Sonnet. Da arco narrativo y la familia lee en segundos mientras los dibujos llegan detrás.
 
-🪜 Cada ilustración es su propia petición a gpt-image, en paralelo. Si una falla, se reintenta solo esa: seis reintentos, una reparación del prompt y, si aun así no sale, el resto del cuento sigue.
+🪜 Cada ilustración es su propia petición a gpt-image, en paralelo. Si una falla, se recupera solo esa, y el remedio depende de la causa: un error técnico se repite tal cual, un rechazo de la moderación pide reescribir la escena. Si aun así no sale, el resto del cuento se lee igual.
 
 ⚓ La consistencia no es investigación, es disciplina: retrato de referencia, estilo fijo y descripción literal del personaje en cada petición. Una criatura nombrada solo como "la criatura" acabó dibujada como cuatro animales distintos.
 
