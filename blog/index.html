@@ -38,7 +38,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Space+Grotesk:wght@500..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/tokens.css?v=3">
-    <link rel="stylesheet" href="../assets/cv.css?v=4">
+    <link rel="stylesheet" href="../assets/cv.css?v=5">
     <link rel="stylesheet" href="../assets/blog.css?v=4">
     <link rel="stylesheet" href="../assets/tailwind.css?v=2">
     <script>
@@ -77,12 +77,33 @@
                 <div>
                     <h2 id="articulos" class="text-2xl font-bold text-gray-100 section-title">Artículos</h2>
                 </div>
-                <span class="badge inline-flex items-center w-fit rounded-full px-3 py-1 text-sm font-semibold">7 publicados</span>
+                <span class="badge inline-flex items-center w-fit rounded-full px-3 py-1 text-sm font-semibold">8 publicados</span>
             </div>
 
             <div class="post-filters" data-post-filters></div>
 
             <div class="post-grid grid grid-cols-1 md:grid-cols-2 gap-5" data-post-grid data-reveal-group>
+                <article class="card post-card rounded-xl overflow-hidden" data-reveal>
+                    <a href="posts/pipeline-cuentos-ilustrados-ia.html" class="block group">
+                        <img src="assets/pipeline-cuentos-ilustrados-ia.svg" alt="Guion en una petición, abanico de ilustraciones en paralelo con tres anclas y escalera de reintentos por página" class="w-full aspect-[16/9] object-cover border-b border-blue-400/10">
+                    </a>
+                    <div>
+                        <div class="p-6">
+                            <p class="text-sm text-blue-300 font-semibold mb-2">16 diciembre 2026 · 5 min</p>
+                            <a href="posts/pipeline-cuentos-ilustrados-ia.html" class="block group">
+                                <h3 class="text-xl font-bold text-gray-100 mb-3 group-hover:text-blue-400 transition-colors">Un cuento ilustrado son quince peticiones, no una</h3>
+                            </a>
+                            <p class="text-gray-400 leading-relaxed">
+                                Cómo genera Talepip un libro ilustrado con IA: el guion en una petición, una ilustración por página en paralelo, fallos contenidos por página y tres anclas de consistencia visual.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 flex flex-wrap gap-2 text-sm text-gray-500">
+                        <span class="badge rounded-full px-3 py-1">IA</span>
+                        <span class="badge rounded-full px-3 py-1">Arquitectura</span>
+                        <span class="badge rounded-full px-3 py-1">Backend</span>
+                    </div>
+                </article>
                 <article class="card post-card rounded-xl overflow-hidden" data-reveal>
                     <a href="posts/impact-driven-growth-outcomes.html" class="block group">
                         <img src="assets/impact-driven-growth-outcomes.svg" alt="Diagrama de la cadena output, outcome e impacto, con el test de inflación y el bucle de hipótesis y experimentos" class="w-full aspect-[16/9] object-cover border-b border-blue-400/10">

@@ -68,6 +68,15 @@ Procesado señales dispositivos seguridad físicos.
 - Servidor MCP público de solo lectura para conectar el CV a cualquier agente (Claude, ChatGPT o un IDE).
 - Código abierto: https://github.com/DemetrioTahoces/DemetrioTahoces.github.io/tree/main/CV/Chatbot
 
+## Proyecto propio: Talepip {#proyecto-talepip}
+- App de cuentos ilustrados con IA para familias con niños pequeños, construida por Demetrio en solitario: idea, producto, backend, app e infraestructura.
+- En producción: publicada en Google Play (diciembre de 2026) y en web, https://talepip.com
+- Pipeline de generación asíncrono: el guion completo sale en una petición a Claude, cada página se ilustra en paralelo con su propia petición y un fallo se contiene por página (reintentos, una reparación acotada del prompt y estado final listo o listo con incidencias), con reintento gratuito para el usuario.
+- Consistencia visual del personaje entre páginas con tres anclas en cada petición: retrato de referencia como imagen de entrada, prompt base del estilo y descripción canónica literal.
+- Stack: backend TypeScript con NestJS (arquitectura hexagonal por módulos) en Vercel; Supabase (Postgres, Auth, Storage, tiempo real); Inngest para orquestar los trabajos; app Flutter para iOS, Android y web con contrato OpenAPI generado; Claude para texto y moderación, OpenAI para imagen y voz.
+- Servidor MCP propio para que un asistente de IA externo cree cuentos con la cuenta de la familia, con el coste validado en servidor antes de gastar saldo.
+- Artículo técnico sobre el pipeline: /blog/posts/pipeline-cuentos-ilustrados-ia.html
+
 ## Formación Académica {#formacion}
 
 ### Máster en IA Aplicada y Optimización de Procesos — Utamed (04/2026-10/2026, finalizado) {#master-ia-aplicada}

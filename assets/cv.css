@@ -1598,3 +1598,8 @@ h2.phase-label { color: var(--accent-text); letter-spacing: 0; font-family: var(
     a, a * { color: var(--print-accent) !important; text-decoration: none; }
     .card h3 a, .card h3 a * { color: var(--print-heading) !important; }
 }
+
+/* Segunda tarjeta de proyecto (compacta, sin panel lateral) */
+.project-card + .project-card { margin-top: 1.5rem; }
+.project-card--compact h3 { font-size: 1.35rem; }
+.project-card--compact .project-desc { max-width: 52rem; }

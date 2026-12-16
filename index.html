@@ -45,7 +45,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Space+Grotesk:wght@500..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/tokens.css?v=3">
-    <link rel="stylesheet" href="assets/cv.css?v=4">
+    <link rel="stylesheet" href="assets/cv.css?v=5">
     <link rel="stylesheet" href="assets/tailwind.css?v=2">
     <script>
         if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -293,7 +293,7 @@
         <div class="section-divider mb-16 rounded-full" data-reveal="line"></div>
 
         <section id="proyecto" class="mb-16 section-block">
-            <p class="section-kicker" data-reveal="fade">Proyecto propio</p>
+            <p class="section-kicker" data-reveal="fade">Proyectos propios</p>
             <h2 class="text-2xl font-bold text-gray-100 mb-8 section-title" data-reveal>Lo que he construido</h2>
 
             <div id="proyecto-asistente" class="card project-card" data-reveal data-spotlight data-evidence="Asistente IA del CV · proyecto propio">
@@ -341,6 +341,20 @@
                     <li><strong>Respuesta con citas</strong>Cada dato enlaza a la sección que lo respalda.</li>
                 </ol>
             </div>
+            <div id="proyecto-talepip" class="card project-card project-card--compact" data-reveal data-spotlight data-evidence="Talepip · proyecto propio">
+                <div class="project-body">
+                    <p class="project-status"><span class="status-dot" aria-hidden="true"></span>En producción · Google Play y web</p>
+                    <h3>Talepip</h3>
+                    <p class="project-desc">App de cuentos ilustrados con IA para familias, construida por mí solo, de la idea a la tienda. Un pipeline asíncrono escribe el guion, ilustra cada página en paralelo con el mismo personaje en todas y la narra; si una página falla, se reintenta solo esa.</p>
+                    <ul class="job-tags" aria-label="Tecnologías">
+                        <li>TypeScript</li><li>NestJS</li><li>Flutter</li><li>Supabase</li><li>Inngest</li><li>Claude</li><li>OpenAI</li><li>MCP</li><li>Vercel</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a href="https://talepip.com" target="_blank" rel="noopener noreferrer" class="btn" data-goatcounter-click="talepip-web">Ver Talepip</a>
+                        <a href="blog/posts/pipeline-cuentos-ilustrados-ia.html" class="btn" data-goatcounter-click="talepip-articulo">Cómo genera un cuento</a>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <div class="section-divider mb-16 rounded-full" data-reveal="line"></div>
@@ -357,18 +371,18 @@
                         <li class="skill-tag" data-used-in="exp-fermax">Desarrollo agéntico con Claude Code (workflows multiagente, skills)</li>
                         <li class="skill-tag" data-used-in="proyecto-asistente">Arquitecturas RAG</li>
                         <li class="skill-tag" data-used-in="proyecto-asistente">LangChain/LangGraph</li>
-                        <li class="skill-tag" data-used-in="exp-fermax proyecto-asistente">Integración de Agentes Autónomos</li>
-                        <li class="skill-tag" data-used-in="exp-fermax proyecto-asistente">Prompting</li>
+                        <li class="skill-tag" data-used-in="exp-fermax proyecto-asistente proyecto-talepip">Integración de Agentes Autónomos</li>
+                        <li class="skill-tag" data-used-in="exp-fermax proyecto-asistente proyecto-talepip">Prompting</li>
                     </ul>
                 </div>
                 <div class="card skill-group p-6 rounded-xl" data-reveal>
                     <h3 class="text-lg font-semibold text-gray-100 mb-3">Backend &amp; Core</h3>
                     <ul class="skill-tags">
                         <li class="skill-tag" data-used-in="exp-fermax exp-opendit exp-inditex exp-securitas-direct exp-alisys">Java (Spring Boot)</li>
-                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit">TypeScript/Node.js (NestJS)</li>
+                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit proyecto-talepip">TypeScript/Node.js (NestJS)</li>
                         <li class="skill-tag" data-used-in="proyecto-asistente">Python</li>
-                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit">Arquitectura Hexagonal</li>
-                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit">DDD</li>
+                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit proyecto-talepip">Arquitectura Hexagonal</li>
+                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit proyecto-talepip">DDD</li>
                         <li class="skill-tag" data-used-in="exp-opendit">CQRS</li>
                         <li class="skill-tag" data-used-in="exp-opendit">BFF</li>
                     </ul>
@@ -378,7 +392,7 @@
                     <ul class="skill-tags">
                         <li class="skill-tag" data-used-in="exp-inditex exp-securitas-direct">Apache Kafka</li>
                         <li class="skill-tag" data-used-in="exp-fermax exp-opendit">RabbitMQ</li>
-                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit">PostgreSQL</li>
+                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit proyecto-talepip">PostgreSQL</li>
                         <li class="skill-tag" data-used-in="exp-fermax exp-opendit">MongoDB</li>
                         <li class="skill-tag" data-used-in="exp-fermax exp-opendit">Redis</li>
                         <li class="skill-tag" data-used-in="exp-inditex">Snowflake</li>
@@ -398,13 +412,13 @@
                 <div class="card skill-group p-6 rounded-xl" data-reveal>
                     <h3 class="text-lg font-semibold text-gray-100 mb-3">Comunicaciones &amp; Otros</h3>
                     <ul class="skill-tags">
-                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit">OpenAPI</li>
+                        <li class="skill-tag" data-used-in="exp-fermax exp-opendit proyecto-talepip">OpenAPI</li>
                         <li class="skill-tag" data-used-in="exp-opendit">GraphQL</li>
                         <li class="skill-tag">gRPC</li>
                         <li class="skill-tag" data-used-in="exp-opendit">OAuth2</li>
                         <li class="skill-tag" data-used-in="exp-alisys">WebRTC</li>
                         <li class="skill-tag" data-used-in="exp-alisys exp-imagine800">VoIP (Asterisk)</li>
-                        <li class="skill-tag" data-used-in="formacion-complementaria">Dart (Flutter)</li>
+                        <li class="skill-tag" data-used-in="formacion-complementaria proyecto-talepip">Dart (Flutter)</li>
                     </ul>
                 </div>
             </div>
@@ -498,6 +512,11 @@
             </div>
             <!-- Los 3 posts más recientes de blog/index.html. new_post.py los mantiene; check_post.py --all lo valida. -->
             <div class="latest-posts" data-latest-posts data-reveal-group data-spotlight>
+                <a class="card latest-post" href="blog/posts/pipeline-cuentos-ilustrados-ia.html" data-reveal>
+                    <p class="latest-post-meta">16 diciembre 2026 · 5 min</p>
+                    <h3 class="latest-post-title">Un cuento ilustrado son quince peticiones, no una</h3>
+                    <div class="latest-post-tags"><span class="badge">IA</span><span class="badge">Arquitectura</span><span class="badge">Backend</span></div>
+                </a>
                 <a class="card latest-post" href="blog/posts/impact-driven-growth-outcomes.html" data-reveal>
                     <p class="latest-post-meta">30 octubre 2026 · 5 min</p>
                     <h3 class="latest-post-title">Outcomes, no output: el deploy en verde no es el resultado</h3>
@@ -507,11 +526,6 @@
                     <p class="latest-post-meta">23 octubre 2026 · 7 min</p>
                     <h3 class="latest-post-title">Git workflow con agentes: una PR, su destino real y una cascada que nadie olvida</h3>
                     <div class="latest-post-tags"><span class="badge">IA</span><span class="badge">Agentes</span><span class="badge">Git</span></div>
-                </a>
-                <a class="card latest-post" href="blog/posts/blue-green-con-estado.html" data-reveal>
-                    <p class="latest-post-meta">22 octubre 2026 · 5 min</p>
-                    <h3 class="latest-post-title">Blue-green con estado: aislar las colas, disciplinar la base de datos</h3>
-                    <div class="latest-post-tags"><span class="badge">Despliegues</span><span class="badge">Mensajería</span><span class="badge">Bases de datos</span></div>
                 </a>
             </div>
         </section>

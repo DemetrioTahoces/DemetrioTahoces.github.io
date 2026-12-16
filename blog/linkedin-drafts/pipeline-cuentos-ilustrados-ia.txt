@@ -1,0 +1,23 @@
+Este mes he publicado Talepip, una app que escribe e ilustra cuentos para niños. La he hecho yo solo, y lo que más me enseñó no fue el prompt. 📚
+
+Un cuento ilustrado con IA no es una petición larga. Es un plan de unas quince peticiones, y el diseño está en cómo se reparten.
+
+Lo que me llevo:
+
+🧩 El guion sale de una vez, con Claude Sonnet. Da arco narrativo y la familia lee en segundos mientras los dibujos llegan detrás.
+
+🪜 Cada ilustración es su propia petición a gpt-image, en paralelo. Si una falla, se reintenta solo esa: seis reintentos, una reparación del prompt y, si aun así no sale, el resto del cuento sigue.
+
+⚓ La consistencia no es investigación, es disciplina: retrato de referencia, estilo fijo y descripción literal del personaje en cada petición. Una criatura nombrada solo como "la criatura" acabó dibujada como cuatro animales distintos.
+
+Decidir la unidad de fallo antes que el prompt vale para cualquier generación multimedia larga.
+
+Lo cuento aquí: 👇
+
+https://demetriotahoces.github.io/blog/posts/pipeline-cuentos-ilustrados-ia.html
+
+Y la app, en https://talepip.com
+
+¿Cómo partís vosotros los trabajos largos con modelos generativos?
+
+#IA #GenAI #Backend #ArquitecturaDeSoftware #Talepip
