@@ -123,19 +123,21 @@
 
     <rect x="620" y="292" width="260" height="50" rx="10" fill="url(#blue-grad)" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
     <text x="638" y="313" fill="#ffffff" font-size="15" font-weight="700">1 &#183; Reintentar igual</text>
-    <text x="638" y="331" fill="#93c5fd" font-size="11.5">misma petici&#243;n, espera creciente</text>
+    <text x="638" y="331" fill="#93c5fd" font-size="11.5">la misma petici&#243;n, con espera creciente</text>
     <text x="864" y="318" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="end">&#215;6</text>
 
     <path d="M750 342 V372" fill="none" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arr-cyan)"/>
-    <text x="760" y="362" fill="#94a3b8" font-size="11">se agotan</text>
+    <text x="760" y="356" fill="#e2e8f0" font-size="11" font-weight="600">si fallan los 6,</text>
+    <text x="760" y="370" fill="#94a3b8" font-size="11">se cambia la petici&#243;n</text>
 
-    <rect x="620" y="380" width="260" height="50" rx="10" fill="url(#blue-grad)" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="638" y="401" fill="#ffffff" font-size="15" font-weight="700">2 &#183; Reparar el prompt</text>
-    <text x="638" y="419" fill="#67e8f9" font-size="11.5">Sonnet lo corrige con el motivo</text>
+    <rect x="620" y="380" width="260" height="60" rx="10" fill="url(#blue-grad)" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="638" y="400" fill="#ffffff" font-size="15" font-weight="700">2 &#183; Reescribir el prompt</text>
+    <text x="638" y="418" fill="#67e8f9" font-size="11.5">Sonnet lo corrige seg&#250;n el error</text>
+    <text x="638" y="432" fill="#67e8f9" font-size="11.5">y se prueba una vez m&#225;s</text>
     <text x="864" y="406" fill="#22d3ee" font-size="14" font-weight="800" text-anchor="end">&#215;1</text>
 
-    <path d="M750 430 V460" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
-    <text x="760" y="450" fill="#94a3b8" font-size="11">sigue fallando</text>
+    <path d="M750 440 V462" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
+    <text x="760" y="456" fill="#94a3b8" font-size="11">sigue fallando</text>
 
     <rect x="620" y="468" width="260" height="76" rx="10" fill="#0b1323" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
     <text x="638" y="489" fill="#e2e8f0" font-size="15" font-weight="700">3 &#183; P&#225;gina fallida</text>
@@ -146,7 +148,7 @@
     <!-- Si un reintento o la reparación salen bien, la página vuelve a "Ilustración lista" -->
     <path d="M880 317 H898 M880 405 H898 M898 405 V268 H866" fill="none" stroke="#4ade80" stroke-opacity="0.7" stroke-width="2"/>
     <path d="M866 268 V260" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
-    <text x="904" y="364" fill="#4ade80" font-size="11" font-weight="600">sale</text>
+    <text x="904" y="296" fill="#4ade80" font-size="11" font-weight="600">sale</text>
 
     <!-- Salidas hacia el estado del cuento -->
     <path d="M880 220 H940" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
