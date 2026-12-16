@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
   <title id="title">Un cuento ilustrado es un plan de trabajos: guion, biblia y una petición por página</title>
-  <desc id="desc">El guion sale en una petición a Claude Sonnet y la biblia visual en otra a Claude Haiku. Después, un abanico de peticiones de ilustración en paralelo a gpt-image, cada una con las tres anclas. Cada página que falla pasa por hasta 6 reintentos en cola, una reparación del prompt y, si sigue fallando, queda como fallida mientras el resto sigue. El cuento termina listo o listo con incidencias; error solo si la moderación aborta antes de ilustrar.</desc>
+  <desc id="desc">El guion sale en una petición a Claude Sonnet y la biblia visual en otra a Claude Haiku. Después, un abanico de peticiones de ilustración en paralelo a gpt-image, cada una con las tres anclas. Cada página que falla pasa por hasta 6 reintentos en cola, una reparación del prompt y, si sigue fallando, queda como fallida: su hueco muestra un marcador con botón de reintentar, gratis, y el resto del cuento se lee igual. Si un reintento o la reparación salen bien, la página queda lista. El cuento termina listo o listo con incidencias; error solo si la moderación aborta antes de ilustrar.</desc>
   <defs>
     <radialGradient id="bg-grad" cx="50%" cy="50%" r="75%">
       <stop offset="0%" stop-color="#0e1d35"/>
@@ -119,40 +119,49 @@
     <rect x="620" y="205" width="260" height="50" rx="10" fill="url(#green-grad)" stroke="#4ade80" stroke-opacity="0.6" stroke-width="1.5"/>
     <text x="638" y="235" fill="#ffffff" font-size="15" font-weight="700">Ilustraci&#243;n lista</text>
 
+    <text x="740" y="282" fill="#94a3b8" font-size="11" text-anchor="middle">falla: error, tiempo agotado o rechazo</text>
+
     <rect x="620" y="292" width="260" height="50" rx="10" fill="url(#blue-grad)" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="638" y="322" fill="#ffffff" font-size="15" font-weight="700">Reintentos en cola</text>
-    <text x="864" y="322" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="end">&#215;6</text>
+    <text x="638" y="313" fill="#ffffff" font-size="15" font-weight="700">1 &#183; Reintentar igual</text>
+    <text x="638" y="331" fill="#93c5fd" font-size="11.5">misma petici&#243;n, espera creciente</text>
+    <text x="864" y="318" fill="#93c5fd" font-size="14" font-weight="800" text-anchor="end">&#215;6</text>
 
     <path d="M750 342 V372" fill="none" stroke="#22d3ee" stroke-width="2.5" marker-end="url(#arr-cyan)"/>
     <text x="760" y="362" fill="#94a3b8" font-size="11">se agotan</text>
 
     <rect x="620" y="380" width="260" height="50" rx="10" fill="url(#blue-grad)" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="638" y="410" fill="#ffffff" font-size="15" font-weight="700">Reparar el prompt</text>
-    <text x="864" y="410" fill="#22d3ee" font-size="14" font-weight="800" text-anchor="end">&#215;1</text>
+    <text x="638" y="401" fill="#ffffff" font-size="15" font-weight="700">2 &#183; Reparar el prompt</text>
+    <text x="638" y="419" fill="#67e8f9" font-size="11.5">Sonnet lo corrige con el motivo</text>
+    <text x="864" y="406" fill="#22d3ee" font-size="14" font-weight="800" text-anchor="end">&#215;1</text>
 
     <path d="M750 430 V460" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
     <text x="760" y="450" fill="#94a3b8" font-size="11">sigue fallando</text>
 
-    <rect x="620" y="468" width="260" height="62" rx="10" fill="#0b1323" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
-    <text x="638" y="495" fill="#e2e8f0" font-size="15" font-weight="700">P&#225;gina fallida</text>
-    <text x="638" y="516" fill="#94a3b8" font-size="12">el resto del cuento sigue</text>
+    <rect x="620" y="468" width="260" height="76" rx="10" fill="#0b1323" fill-opacity="0.8" stroke="#94a3b8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="638" y="489" fill="#e2e8f0" font-size="15" font-weight="700">3 &#183; P&#225;gina fallida</text>
+    <text x="638" y="508" fill="#94a3b8" font-size="11.5">su hueco muestra un marcador con</text>
+    <text x="638" y="523" fill="#94a3b8" font-size="11.5">bot&#243;n de reintentar, gratis; el resto</text>
+    <text x="638" y="538" fill="#94a3b8" font-size="11.5">del cuento se lee igual</text>
 
-    <!-- Raíl de "ok" hacia el estado -->
-    <path d="M880 230 H910 M880 317 H910 M880 405 H910 M910 405 V230" fill="none" stroke="#4ade80" stroke-opacity="0.7" stroke-width="2"/>
-    <path d="M910 247 H940" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
-    <text x="918" y="330" fill="#4ade80" font-size="11" font-weight="600">ok</text>
-    <path d="M880 499 H940" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
+    <!-- Si un reintento o la reparación salen bien, la página vuelve a "Ilustración lista" -->
+    <path d="M880 317 H898 M880 405 H898 M898 405 V268 H866" fill="none" stroke="#4ade80" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M866 268 V260" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
+    <text x="904" y="364" fill="#4ade80" font-size="11" font-weight="600">sale</text>
+
+    <!-- Salidas hacia el estado del cuento -->
+    <path d="M880 220 H940" fill="none" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arr-green)"/>
+    <path d="M880 506 H940" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr-gray)"/>
 
     <!-- Columna 4: estado del cuento -->
-    <rect x="948" y="190" width="172" height="364" rx="14" fill="url(#panel-grad)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5"/>
-    <text x="1034" y="216" fill="#cbd5e1" font-size="11" font-weight="800" letter-spacing="0.8" text-anchor="middle">ESTADO DEL CUENTO</text>
+    <rect x="948" y="166" width="172" height="388" rx="14" fill="url(#panel-grad)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5"/>
+    <text x="1034" y="189" fill="#cbd5e1" font-size="11" font-weight="800" letter-spacing="0.8" text-anchor="middle">ESTADO DEL CUENTO</text>
 
-    <rect x="962" y="230" width="144" height="34" rx="9" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.55"/>
-    <text x="1034" y="252" fill="#4ade80" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">listo</text>
+    <rect x="962" y="203" width="144" height="34" rx="9" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.55"/>
+    <text x="1034" y="225" fill="#4ade80" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">listo</text>
 
-    <rect x="962" y="480" width="144" height="38" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/>
-    <text x="1034" y="497" fill="#22d3ee" font-size="11" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">listo_con_</text>
-    <text x="1034" y="511" fill="#22d3ee" font-size="11" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">incidencias</text>
+    <rect x="962" y="487" width="144" height="38" rx="9" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="1034" y="504" fill="#22d3ee" font-size="11" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">listo_con_</text>
+    <text x="1034" y="518" fill="#22d3ee" font-size="11" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace">incidencias</text>
 
     <text x="1034" y="300" fill="#94a3b8" font-size="12" text-anchor="middle">Reintentar una</text>
     <text x="1034" y="318" fill="#94a3b8" font-size="12" text-anchor="middle">p&#225;gina fallida</text>
