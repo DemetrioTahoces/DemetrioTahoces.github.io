@@ -1,12 +1,12 @@
-Este mes he publicado Talepip, una app que escribe e ilustra cuentos para niños. La he hecho yo solo, y lo que más me enseñó no fue el prompt. 📚
+Este mes he publicado Talepip, una app que escribe e ilustra cuentos para niños. 📚
 
 Un cuento ilustrado con IA no es una petición larga. Es un plan de unas quince peticiones, y el diseño está en cómo se reparten.
 
 Lo que me llevo:
 
-🧩 El guion sale de una vez, con Claude Sonnet. Da arco narrativo y la familia lee en segundos mientras los dibujos llegan detrás.
+🧩 El guion sale de una vez, con Claude Sonnet. Da arco narrativo. Después, Haiku crea una biblia visual (una ficha de cada personaje secundario, objeto y escenario que se repite) para maximizar la consistencia antes de generar las imágenes.
 
-🪜 Cada ilustración es su propia petición a gpt-image, en paralelo. Si una falla, se recupera solo esa, y el remedio depende de la causa: un error técnico se repite tal cual, un rechazo de la moderación pide reescribir la escena. Si aun así no sale, el resto del cuento se lee igual.
+🪜 Cada ilustración es su propia petición a gpt-image, en paralelo, y si una falla se recupera solo esa. Aquí aprendí que el remedio depende de la causa: un error técnico (una caída, la cuota agotada) se arregla repitiendo la misma petición, pero un rechazo de la moderación no, porque hay que reescribir la escena. Justo estoy separando esas dos vías. Si aun así no sale, esa página queda pendiente y el resto del cuento se lee igual.
 
 ⚓ La consistencia no es investigación, es disciplina: retrato de referencia, estilo fijo y descripción literal del personaje en cada petición. Una criatura nombrada solo como "la criatura" acabó dibujada como cuatro animales distintos.
 
@@ -18,6 +18,6 @@ https://demetriotahoces.github.io/blog/posts/pipeline-cuentos-ilustrados-ia.html
 
 Y la app, en https://talepip.com
 
-¿Cómo partís vosotros los trabajos largos con modelos generativos?
+¿Cómo partís vosotros los trabajos largos con LLMs?
 
 #IA #GenAI #Backend #ArquitecturaDeSoftware #Talepip
