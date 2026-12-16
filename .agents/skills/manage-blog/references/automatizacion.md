@@ -11,6 +11,7 @@ Todos desde la raíz del repo, solo stdlib salvo `svg-to-png.mjs` (puppeteer-cor
 | `check_post.py` | Validador. Errores bloquean; avisos se revisan. `--minutes N` (objetivo del usuario), `--forbid TERM` (empresa o producto que no puede aparecer, también desde `forbidden-terms.local.txt`, ignorado por git), `--fix` (minutos y etiquetas de la tarjeta, "Sigue leyendo" y "Últimos artículos" de la home), `--check-urls` (Fuentes por red; 403 es aviso, 404/410 error). Falla si falta la ficha de autor o "Sigue leyendo", si este no enlaza 2 posts distintos y existentes, o si él o la home no cuadran con el índice. |
 | `build_png.py <slug>` | Instala dependencias si faltan, localiza Chrome y convierte el SVG en PNG 1200x630. |
 | `validate.py <slug> ...` | `check_post.py` con los mismos argumentos, `scripts/sync_skills.py --check`, `llms.txt` regenerado y tests offline. No lanza evals. |
+| `linkedin_email.py <slug>` | Imprime en JSON `subject`, `body` y `htmlBody` del correo con el draft de LinkedIn. En `htmlBody` trocea URLs y dominios en varios `<span>` para que Gmail no los autoenlace (y no los redirija por `google.com/url`); copiados, salen limpios. |
 | `screenshot.mjs <slug>` | Capturas de escritorio y móvil con servidor estático en marcha. |
 
 ## Puertas transversales (`scripts/`, mapa en `.agents/README.md`)

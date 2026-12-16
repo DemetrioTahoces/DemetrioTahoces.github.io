@@ -20,6 +20,7 @@ Todo lo que se pueda expresar como regla va a un script y no se repite aquí com
 | Metadatos, JSON-LD, anclas, enlaces, ids, orden del índice, ficha frente al post | Título, descripción SEO, resumen de la ficha |
 | Marcadores sin sustituir, términos prohibidos, dashes, paleta del SVG, emojis (cuenta, marcado, repetición) | Qué emoji y dónde, tono, auditoría del humanizer |
 | Enlaces de Fuentes vivos (`--check-urls`) | Que cada fuente diga lo que se le atribuye |
+| Correo del draft de LinkedIn sin autoenlace de Gmail (`linkedin_email.py`) | Nada: se envía tal cual |
 | SVG a PNG (`build_png.py`), `llms.txt`, tests, skills sincronizadas (`validate.py`, `sync_skills.py`) | Diseño del diagrama y revisión visual del PNG |
 
 Detalle de cada script, CI y el hook de push: `references/automatizacion.md`.
